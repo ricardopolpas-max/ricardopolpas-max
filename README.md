@@ -20,9 +20,9 @@ Protocolo de comunicação de banco de dados desenvolvido do zero. V1.0 com supo
 
 ---
 
-### Ukiceker Gestor — Sistema de Gestão Comercial · Privado · Em desenvolvimento ativo
-Arquitetura Central + Satélites com sincronização assíncrona. ACL granular com 8 ações, dois modos de transporte de sync (.ukisync / bridge WebSocket), UUID v4/v5 para deduplicação distribuída. Conformidade com LGPD, Marco Civil, CDC, CFM, ANS e Reforma Tributária.
-Stack: Python, FastAPI, Vue 3, Vite, MySQL, JWT, bcrypt, HMAC-SHA256, SSL/TLS.
+### Ukiceker Gestor — Plataforma de Blindagem do Ecossistema de Saúde Municipal · Privado · Em desenvolvimento ativo
+Três pilares: Jurídico (defesa, regressivos, Tema 793/STF), Administrativo (FMS, TCE, LC 141/2012) e Tecnológico (sincronização, integrações com sistemas federais).
+Stack: Python, FastAPI, Vue 3, MySQL, via Ukiceker Conecta.
 
 ---
 
